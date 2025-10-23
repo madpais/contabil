@@ -1,0 +1,507 @@
+/* Estilos para Relatórios e Demonstrações Contábeis */
+
+.report-content {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.report-header {
+    background: var(--bg-tertiary);
+    padding: 2rem;
+    text-align: center;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.report-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.report-subtitle {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 0.25rem;
+}
+
+.report-period {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.report-body {
+    padding: 2rem;
+}
+
+/* Balance Sheet Styles */
+.balance-sheet {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.balance-section {
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+}
+
+.balance-section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    text-align: center;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.balance-group {
+    margin-bottom: 1.5rem;
+}
+
+.balance-group:last-child {
+    margin-bottom: 0;
+}
+
+.balance-group-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+    padding: 0.5rem;
+    background: var(--bg-primary);
+    border-radius: var(--radius-sm);
+}
+
+.balance-account {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    margin-bottom: 0.25rem;
+    border-radius: var(--radius-sm);
+    transition: background-color 0.2s ease;
+}
+
+.balance-account:hover {
+    background: var(--bg-primary);
+}
+
+.balance-account-name {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.balance-account-value {
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 0.875rem;
+}
+
+.balance-subtotal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    margin-top: 0.5rem;
+    background: var(--bg-primary);
+    border-radius: var(--radius-sm);
+    border-top: 1px solid var(--border-color);
+    font-weight: 600;
+}
+
+.balance-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    background: var(--primary-color);
+    color: var(--text-light);
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+/* Income Statement Styles */
+.income-statement {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.income-section {
+    margin-bottom: 2rem;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+}
+
+.income-section-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.income-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.income-item:last-child {
+    border-bottom: none;
+}
+
+.income-item-name {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.income-item-value {
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 0.875rem;
+}
+
+.income-subtotal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    margin-top: 0.5rem;
+    border-top: 1px solid var(--border-color);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.income-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    background: var(--primary-color);
+    color: var(--text-light);
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+.income-total.positive {
+    background: var(--success-color);
+}
+
+.income-total.negative {
+    background: var(--danger-color);
+}
+
+/* Cash Flow Styles */
+.cash-flow {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.cash-flow-section {
+    margin-bottom: 2rem;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+}
+
+.cash-flow-section-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.cash-flow-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.cash-flow-item:last-child {
+    border-bottom: none;
+}
+
+.cash-flow-item-name {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.cash-flow-item-value {
+    font-family: var(--font-mono);
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.cash-flow-item-value.positive {
+    color: var(--success-color);
+}
+
+.cash-flow-item-value.negative {
+    color: var(--danger-color);
+}
+
+.cash-flow-subtotal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    margin-top: 0.5rem;
+    border-top: 1px solid var(--border-color);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Trial Balance Styles */
+.trial-balance {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.trial-balance-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.trial-balance-table th {
+    background: var(--bg-tertiary);
+    padding: 1rem;
+    text-align: center;
+    font-weight: 700;
+    color: var(--text-primary);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.trial-balance-table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--border-light);
+    text-align: center;
+}
+
+.trial-balance-table td:first-child {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.trial-balance-table td:nth-child(2) {
+    text-align: left;
+    color: var(--text-primary);
+}
+
+.trial-balance-table td:nth-child(n+3) {
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.trial-balance-table tfoot td {
+    background: var(--bg-tertiary);
+    font-weight: 700;
+    color: var(--text-primary);
+    border-top: 2px solid var(--border-color);
+}
+
+/* Equity Changes Styles */
+.equity-changes {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.equity-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.equity-table th {
+    background: var(--bg-tertiary);
+    padding: 1rem;
+    text-align: center;
+    font-weight: 700;
+    color: var(--text-primary);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.equity-table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--border-light);
+    text-align: center;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.equity-table td:first-child {
+    text-align: left;
+    font-family: var(--font-family);
+    color: var(--text-primary);
+}
+
+.equity-table tfoot td {
+    background: var(--bg-tertiary);
+    font-weight: 700;
+    color: var(--text-primary);
+    border-top: 2px solid var(--border-color);
+}
+
+/* Print Styles */
+@media print {
+    .header,
+    .sidebar,
+    .view-header,
+    .report-controls {
+        display: none !important;
+    }
+    
+    .main-content {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .report-content {
+        border: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+    }
+    
+    .report-header {
+        background: white !important;
+        border-bottom: 2px solid #000 !important;
+    }
+    
+    .report-body {
+        padding: 1rem !important;
+    }
+    
+    .balance-sheet {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+    
+    .balance-section,
+    .income-section,
+    .cash-flow-section {
+        background: white !important;
+        border: 1px solid #000 !important;
+        break-inside: avoid;
+    }
+    
+    .trial-balance-table,
+    .equity-table {
+        border: 1px solid #000 !important;
+    }
+    
+    .trial-balance-table th,
+    .trial-balance-table td,
+    .equity-table th,
+    .equity-table td {
+        border: 1px solid #000 !important;
+    }
+}
+
+/* Responsive Design for Reports */
+@media (max-width: 1024px) {
+    .balance-sheet {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .trial-balance-table,
+    .equity-table {
+        font-size: 0.75rem;
+    }
+    
+    .trial-balance-table th,
+    .trial-balance-table td,
+    .equity-table th,
+    .equity-table td {
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .report-header {
+        padding: 1rem;
+    }
+    
+    .report-body {
+        padding: 1rem;
+    }
+    
+    .balance-section,
+    .income-section,
+    .cash-flow-section {
+        padding: 1rem;
+    }
+    
+    .report-title {
+        font-size: 1.25rem;
+    }
+    
+    .report-subtitle {
+        font-size: 1rem;
+    }
+    
+    .balance-section-title,
+    .income-section-title,
+    .cash-flow-section-title {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .trial-balance,
+    .equity-changes {
+        overflow-x: auto;
+    }
+    
+    .trial-balance-table,
+    .equity-table {
+        min-width: 600px;
+        font-size: 0.7rem;
+    }
+    
+    .balance-account,
+    .income-item,
+    .cash-flow-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+    
+    .balance-account-value,
+    .income-item-value,
+    .cash-flow-item-value {
+        align-self: flex-end;
+    }
+}
